@@ -1,0 +1,9 @@
+1. No exponer datos personales innecesarios en perfiles o publicaciones.
+
+2. Proteger credenciales con contraseñas fuertes y autenticación en dos pasos.
+
+3. Usar conexiones seguras (HTTPS, VPN en redes públicas).
+
+4. Registrar accesos para detectar intentos sospechosos o no autorizados.
+
+5. Limitar acceso a información sensible solo a usuarios con permisos adecuados.

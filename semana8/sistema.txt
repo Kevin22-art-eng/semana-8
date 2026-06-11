@@ -1,0 +1,3 @@
+Qué información muestra cada comando:
+- uname -a: Muestra información general del sistema operativo y del kernel.
+- whoami: Muestra el usuario actual en sesión.

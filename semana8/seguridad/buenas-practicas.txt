@@ -1,0 +1,4 @@
+echo "1. Activar la autenticación en dos pasos" > buenas-practicas.txt
+echo "2. Revisar y aplicar actualizaciones de seguridad" >> buenas-practicas.txt
+echo "3. No abrir enlaces sospechosos en correos electrónicos" >> buenas-practicas.txt
+cat buenas-practicas.txt
